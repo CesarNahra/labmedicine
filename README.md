@@ -25,7 +25,7 @@ There is here which my API can do, it support you to create, update(only one dat
 
 # Installation
 
-1. First of all, we need to clone the project that allocated in my [GitHub](https://www.github.com/CesarNahra), go to Code and click on Dowload Zip
+1. First of all, we need to clone the project that allocated in my [GitHub](https://www.github.com/CesarNahra), go into Repositories, access the repository named labmedicine, then go to Code and click on Dowload Zip
 
 2. Project in your PC yet you run Virtual Studio Code or an IDE of your preference
 
