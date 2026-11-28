@@ -22,6 +22,7 @@ There is here which my API can do, it support you to create, update(only one dat
         - localhost:3000/patients
     - UPDATE
         - localhost:3000/patients/:id
+        - localhost:3000/patients/:id/status
     - DELETE
         - localhost:3000/patients/:id
 * Doctors
@@ -31,6 +32,7 @@ There is here which my API can do, it support you to create, update(only one dat
         - localhost:3000/doctors
     - UPDATE
         - localhost:3000/doctors/:id
+        - localhost:3000/patients/:id/status
     - DELETE
         - localhost:3000/doctors/:id
 * Nurses
