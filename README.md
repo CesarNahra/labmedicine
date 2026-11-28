@@ -13,6 +13,36 @@ There is here which my API can do, it support you to create, update(only one dat
 | FIND | FIND | FIND
 | DELETE | DELETE | DELETE
 
+# Endpoints
+
+* Patients
+    - CREATE
+        - localhost:3000/patients
+    - READ
+        - localhost:3000/patients
+    - UPDATE
+        - localhost:3000/patients/:id
+    - DELETE
+        - localhost:3000/patients/:id
+* Doctors
+    - CREATE
+        - localhost:3000/doctors
+    - READ
+        - localhost:3000/doctors
+    - UPDATE
+        - localhost:3000/doctors/:id
+    - DELETE
+        - localhost:3000/doctors/:id
+* Nurses
+    - CREATE
+        - localhost:3000/nurses
+    - READ
+        - localhost:3000/nurses
+    - UPDATE
+        - localhost:3000/nurses/:id
+    - DELETE
+        - localhost:3000/nurses/:id
+
 # Techs
 
 * [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) - Language widely used into project to applicate what your application will do
